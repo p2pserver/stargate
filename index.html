@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#08070b" />
+  <meta name="description" content="Discover ambitious ideas, back independent creators, and launch your next big project on Stargate." />
+  <title>Stargate — Discover. Back. Bring Ideas to Life.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-main">
+      <a class="brand" href="#" aria-label="Stargate home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><path d="M32 3 41 23 61 32 41 41 32 61 23 41 3 32 23 23Z"/><path d="M32 14 38 26 50 32 38 38 32 50 26 38 14 32 26 26Z"/></svg>
+        </span>
+        <span class="brand-name">Stargate<span class="tm">™</span></span>
+      </a>
+
+      <form class="search" id="searchForm" role="search">
+        <span class="search-diamond" aria-hidden="true">◇</span>
+        <label class="sr-only" for="campaignSearch">Search campaigns</label>
+        <input id="campaignSearch" type="search" placeholder="Search campaigns (e.g., tech, games, design, film)" />
+        <button type="submit" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>
+      </form>
+
+      <div class="header-actions">
+        <button class="round-action" aria-label="Mobile app"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M10 5h4M11 18.5h2"/></svg></button>
+        <button class="round-action" aria-label="Shopping cart"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 1.9-1.4L22 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg></button>
+        <button class="round-action" aria-label="Language and region"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4M12 2.8c2.5 2.5 3.8 5.6 3.8 9.2S14.5 18.7 12 21.2C9.5 18.7 8.2 15.6 8.2 12S9.5 5.3 12 2.8Z"/></svg></button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      </div>
+    </div>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a class="nav-link active" href="#discover"><span class="nav-grid">✣</span>Discover <span class="chevron">⌄</span></a>
+      <a class="nav-link" href="#launch"><span class="nav-emoji">🚀</span>Fund a Project</a>
+      <a class="nav-link" href="#trending"><span class="nav-emoji">▥</span>Top Campaigns</a>
+      <a class="nav-link" href="#categories"><span class="nav-emoji">▱</span>Categories</a>
+      <a class="nav-link" href="#film"><span class="nav-emoji">▣</span>Film &amp; Media</a>
+      <a class="nav-link" href="#games"><span class="nav-emoji">🎮</span>Games</a>
+      <a class="nav-link" href="#tech"><span class="nav-emoji">▦</span>Tech &amp; Innovation</a>
+      <a class="nav-link" href="#art"><span class="nav-emoji">◢</span>Art &amp; Design</a>
+      <a class="nav-link" href="#fashion"><span class="nav-emoji">◆</span>Fashion</a>
+      <a class="nav-link" href="#more">More <span class="chevron">⌄</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section page-shell" id="discover">
+      <div class="section-heading">
+        <h1><span class="heading-icon">✦</span> Explore Crowdfunding on Stargate</h1>
+        <button class="text-link" id="launchTop">Launch a Project <span>⟶</span></button>
+      </div>
+
+      <div class="featured-wrap">
+        <button class="carousel-arrow prev" id="prevSlide" aria-label="Previous campaigns">‹</button>
+        <div class="featured-grid" id="featuredGrid">
+          <article class="featured-card feature-ar">
+            <div class="feature-copy">
+              <span class="eyebrow">Featured Campaign</span>
+              <h2>Next-Gen<br>AR Glasses</h2>
+              <p>Augmented reality for everyday life</p>
+              <div class="funding-bar"><span style="width: 84%"></span></div>
+              <div class="funding-meta"><strong>142% Funded</strong><i></i><strong>$284,720</strong><i></i><span>12 Days Left</span></div>
+            </div>
+            <span class="card-glow"></span>
+          </article>
+
+          <article class="featured-card feature-audio">
+            <div class="feature-copy">
+              <span class="eyebrow">Tech Innovation</span>
+              <h2>Modular<br>Headphones</h2>
+              <p>Customize. Upgrade. Keep Forever.</p>
+              <div class="funding-bar"><span style="width: 96%"></span></div>
+              <div class="funding-meta"><strong>198% Funded</strong><i></i><strong>$396,880</strong><i></i><span>8 Days Left</span></div>
+            </div>
+            <span class="card-glow"></span>
+          </article>
+
+          <article class="featured-card feature-game">
+            <div class="feature-copy">
+              <span class="eyebrow">Creative Project</span>
+              <h2>Indie Game:<br>Starborne</h2>
+              <p>A sci-fi adventure RPG</p>
+              <div class="funding-bar"><span style="width: 76%"></span></div>
+              <div class="funding-meta"><strong>127% Funded</strong><i></i><strong>$127,400</strong><i></i><span>16 Days Left</span></div>
+            </div>
+            <span class="card-glow"></span>
+          </article>
+        </div>
+        <button class="carousel-arrow next" id="nextSlide" aria-label="Next campaigns">›</button>
+      </div>
+      <div class="carousel-dots" id="carouselDots" aria-label="Featured campaign pages">
+        <button class="dot active" aria-label="Show first campaign set"></button>
+        <button class="dot" aria-label="Show second campaign set"></button>
+        <button class="dot" aria-label="Show third campaign set"></button>
+      </div>
+    </section>
+
+    <section class="trending-section page-shell" id="trending">
+      <div class="section-heading trending-heading">
+        <h2><span class="fire">♨</span> Trending Campaigns</h2>
+        <a class="text-link" href="#campaigns">See More Campaigns <span>⟶</span></a>
+      </div>
+
+      <div class="filter-row" id="categories">
+        <button class="filter-chip selected" data-filter="all">All projects</button>
+        <button class="filter-chip" data-filter="tech">Tech &amp; Innovation</button>
+        <button class="filter-chip" data-filter="games">Games</button>
+        <button class="filter-chip" data-filter="design">Art &amp; Design</button>
+        <button class="filter-chip" data-filter="film">Film &amp; Media</button>
+      </div>
+
+      <div class="campaign-grid" id="campaignGrid">
+        <article class="campaign-card" data-category="tech" data-search="orbit one smart home tech innovation">
+          <div class="campaign-image image-orbit"><span class="image-tag">TECH</span><span class="image-symbol">◉</span></div>
+          <div class="campaign-content">
+            <div class="creator">by Orbit Labs</div>
+            <h3>Orbit One: A smarter home hub</h3>
+            <p>One beautifully simple center for your connected life.</p>
+            <div class="mini-progress"><span style="width:72%"></span></div>
+            <div class="card-stats"><strong>$72,480</strong><span>72% funded</span></div>
+            <div class="card-bottom"><span>14 days left</span><button class="save-btn" aria-label="Save Orbit One campaign">♡</button></div>
+          </div>
+        </article>
+
+        <article class="campaign-card" data-category="games" data-search="neon drift indie game racing">
+          <div class="campaign-image image-neon"><span class="image-tag">GAMES</span><span class="image-title">NEON<br>DRIFT</span></div>
+          <div class="campaign-content">
+            <div class="creator">by Night Shift Studio</div>
+            <h3>Neon Drift: After Hours</h3>
+            <p>An atmospheric arcade racer set in a city that never sleeps.</p>
+            <div class="mini-progress"><span style="width:88%"></span></div>
+            <div class="card-stats"><strong>$44,120</strong><span>88% funded</span></div>
+            <div class="card-bottom"><span>6 days left</span><button class="save-btn" aria-label="Save Neon Drift campaign">♡</button></div>
+          </div>
+        </article>
+
+        <article class="campaign-card" data-category="design" data-search="form function furniture design">
+          <div class="campaign-image image-form"><span class="image-tag">DESIGN</span><span class="image-title">FORM<br>&amp; FUNCTION</span></div>
+          <div class="campaign-content">
+            <div class="creator">by Common Form</div>
+            <h3>Form &amp; Function: Everyday objects</h3>
+            <p>Thoughtful, modular pieces made for modern living.</p>
+            <div class="mini-progress"><span style="width:61%"></span></div>
+            <div class="card-stats"><strong>$30,650</strong><span>61% funded</span></div>
+            <div class="card-bottom"><span>21 days left</span><button class="save-btn" aria-label="Save Form and Function campaign">♡</button></div>
+          </div>
+        </article>
+
+        <article class="campaign-card" data-category="film" data-search="beyond blue documentary film ocean">
+          <div class="campaign-image image-film"><span class="image-tag">FILM</span><span class="image-title">BEYOND<br>BLUE</span></div>
+          <div class="campaign-content">
+            <div class="creator">by Tidepool Pictures</div>
+            <h3>Beyond Blue: The living ocean</h3>
+            <p>A cinematic journey into the ecosystems beneath the waves.</p>
+            <div class="mini-progress"><span style="width:93%"></span></div>
+            <div class="card-stats"><strong>$93,700</strong><span>93% funded</span></div>
+            <div class="card-bottom"><span>3 days left</span><button class="save-btn" aria-label="Save Beyond Blue campaign">♡</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No campaigns match that search. Try another keyword or category.</p>
+    </section>
+
+    <section class="value-strip page-shell" aria-label="Why Stargate">
+      <div class="value-item"><span class="value-icon">♧</span><div><strong>Discover</strong><span>creative projects</span></div></div>
+      <div class="value-item"><span class="value-icon">♙♙</span><div><strong>Back</strong><span>innovators &amp; creators</span></div></div>
+      <div class="value-item"><span class="value-icon">ϟ</span><div><strong>Bring ideas</strong><span>to life</span></div></div>
+      <div class="value-item"><span class="value-icon">◇</span><div><strong>Secure</strong><span>&amp; trusted funding</span></div></div>
+      <div class="value-item"><span class="value-icon">◎</span><div><strong>A global community</strong><span>of backers</span></div></div>
+    </section>
+
+    <section class="launch-banner page-shell" id="launch">
+      <div><span class="eyebrow">Your idea starts here</span><h2>Have an idea worth sharing?</h2><p>Bring your next big thing to the Stargate community.</p></div>
+      <button class="primary-btn" id="launchBottom">Start a Campaign <span>⟶</span></button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#"><span class="brand-mark"><svg viewBox="0 0 64 64"><path d="M32 3 41 23 61 32 41 41 32 61 23 41 3 32 23 23Z"/><path d="M32 14 38 26 50 32 38 38 32 50 26 38 14 32 26 26Z"/></svg></span><span class="brand-name">Stargate<span class="tm">™</span></span></a>
+    <span>Discover. Back. Bring ideas to life.</span>
+    <span>© 2026 Stargate. Concept demonstration.</span>
+  </footer>
+
+  <dialog class="launch-dialog" id="launchDialog">
+    <form method="dialog" class="dialog-close-form"><button class="dialog-close" aria-label="Close dialog">×</button></form>
+    <div class="dialog-mark">✦</div>
+    <span class="eyebrow">Launch on Stargate</span>
+    <h2>Make your idea happen.</h2>
+    <p>This front-end demo shows the campaign-start flow. Connect it to your account and campaign API to accept submissions.</p>
+    <form id="projectForm" class="project-form">
+      <label for="projectName">Project name</label>
+      <input id="projectName" name="projectName" placeholder="Give your project a name" required />
+      <label for="projectCategory">Category</label>
+      <select id="projectCategory" name="projectCategory" required>
+        <option value="">Choose a category</option><option>Tech &amp; Innovation</option><option>Games</option><option>Art &amp; Design</option><option>Film &amp; Media</option><option>Fashion</option>
+      </select>
+      <button class="primary-btn" type="submit">Continue <span>⟶</span></button>
+    </form>
+    <p class="form-message" id="formMessage" role="status"></p>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
